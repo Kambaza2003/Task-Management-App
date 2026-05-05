@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management App</title>
+    <link rel="stylesheet" href="Style 1.0.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <h1>Task Management App</h1>
+        <div class="task-input">
+            <input type="text" id="taskInput" placeholder="Add a new task...">
+            <!-- Text input for entering new tasks -->
+            <input type="datetime-local" id="taskDate" placeholder="Set due date">
+            <!-- Input for selecting due date and time -->
+            <button onclick="addTask()">Add Task</button>
+            <!-- Button that triggers addTask() function in JavaScript when clicked -->
+        </div>
+
+        <ul id="taskList"></ul>
+        <!-- Unordered list where tasks will be displayed dynamically
+             JavaScript will insert <li> items here -->
+    </div>
+
+    <script src="Script 1.0.js"></script>
+
+</body>
+</html>
